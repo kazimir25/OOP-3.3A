@@ -1,0 +1,8 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="../UnitTest33/UnitTest33.vcxproj" />
+  <Project Path="OOP 3.3A.vcxproj" />
+</Solution>
